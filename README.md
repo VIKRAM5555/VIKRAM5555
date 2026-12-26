@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Lakshmi%20Narashimman%20M&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=React%20%7C%20Python%20%7C%20Frappe%20and%20ERPNext%20%7C%20AI%20Engineering&descAlignY=58&descSize=18" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Lakshmi%20Narashimman%20M&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=React%20%7C%20Python%20%7C%20Frappe%20and%20ERPNext%20%7C%20AI%20Engineering&descAlignY=58&descSize=18" width="100%" alt="header"/>
 
-<a href="https://github.com/VIKRAM5555"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=36BCF7&center=true&vCenter=true&width=650&lines=Developer+at+AgniKul+Cosmos;React+%2B+Python+%2B+Frappe+%2B+ERPNext;3.5+years+building+ERP+apps+and+dashboards;Learning+AI+engineering+in+public%3A+LLMs%2C+RAG%2C+agents" alt="Typing intro"/></a>
+<img src="./assets/neural-hero.svg" width="100%" alt="Neural network animation: React, Python, Frappe and ERPNext flowing into AI Engineer"/>
+
+<a href="https://github.com/VIKRAM5555"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1200&color=36BCF7&center=true&vCenter=true&width=650&lines=Developer+at+AgniKul+Cosmos;React+%2B+Python+%2B+Frappe+%2B+ERPNext;3.5+years+building+ERP+apps+and+dashboards;Learning+AI+engineering+in+public%3A+LLMs%2C+RAG%2C+agents" alt="Typing intro"/></a>
 
 <p>
 <a href="https://www.linkedin.com/in/lakshmi-narashimman-m-b089b0164"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -11,6 +13,12 @@
 </p>
 
 </div>
+
+## My career agent, running
+
+<p align="center">
+  <img src="./assets/agent-terminal.svg" width="100%" alt="Terminal animation: a career agent loads my React, Python, Frappe and ERPNext profile and plans the path to AI engineer"/>
+</p>
 
 ## About me
 
@@ -42,6 +50,18 @@ class LakshmiNarashimman:
   <img src="https://img.shields.io/badge/LLMs_%26_RAG-learning-FF6F00?style=for-the-badge" alt="LLMs and RAG, learning"/>
 </p>
 
+## Live learning log
+
+This section updates itself every night from [ai-engineer-learning-log](https://github.com/VIKRAM5555/ai-engineer-learning-log).
+
+<!--LOG:START-->
+| Days logged | Latest entry | Where I am | Up next |
+| :---: | :---: | --- | --- |
+| **1** | [2026-12-26](https://github.com/VIKRAM5555/ai-engineer-learning-log/blob/main/log/2026-12-26.md) | Phase 1 (Launchpad), Week 1: Python for AI builders. | pandas quiz, then typing, dataclasses and Pydantic. |
+
+> Latest: Finished the NumPy topics: arrays, slicing, `axis`, views and copies, random numbers with a seed.
+<!--LOG:END-->
+
 ## AI engineering projects
 
 | Project | What it does | Stack |
@@ -59,15 +79,23 @@ New projects are added here as I finish each phase of my roadmap.
 - [ ] AI full-stack specialisation
 - [ ] Capstone and demo day
 
-## GitHub activity
+## Contributions in 3D
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg"/>
+  <img src="./profile-3d-contrib/profile-green-animate.svg" width="100%" alt="3D contribution graph"/>
+</picture>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=VIKRAM5555&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/VIKRAM5555/VIKRAM5555/output/github-snake-dark.svg" alt="Contribution snake animation"/>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VIKRAM5555/VIKRAM5555/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VIKRAM5555/VIKRAM5555/output/github-snake.svg"/>
+  <img src="https://raw.githubusercontent.com/VIKRAM5555/VIKRAM5555/output/github-snake.svg" alt="Contribution snake animation"/>
+</picture>
 
 <div align="center">
 
