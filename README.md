@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Lakshmi%20Narashimman%20M&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=React%20%7C%20Python%20%7C%20Frappe%20%26%20ERPNext%20%7C%20AI%20Engineering&descAlignY=58&descSize=18" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Lakshmi%20Narashimman%20M&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=React%20%7C%20Python%20%7C%20Frappe%20and%20ERPNext%20%7C%20AI%20Engineering&descAlignY=58&descSize=18" width="100%" alt="header"/>
 
 <a href="https://github.com/VIKRAM5555"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=36BCF7&center=true&vCenter=true&width=650&lines=Developer+at+AgniKul+Cosmos;React+%2B+Python+%2B+Frappe+%2B+ERPNext;3.5+years+building+ERP+apps+and+dashboards;Learning+AI+engineering+in+public%3A+LLMs%2C+RAG%2C+agents" alt="Typing intro"/></a>
 
@@ -62,8 +62,7 @@ New projects are added here as I finish each phase of my roadmap.
 ## GitHub activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=VIKRAM5555&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" alt="GitHub stats"/>
-  <img src="https://streak-stats.demolab.com?user=VIKRAM5555&theme=tokyonight&hide_border=true" height="165" alt="GitHub streak"/>
+  <img src="https://streak-stats.demolab.com?user=VIKRAM5555&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 </p>
 
 <p align="center">
